@@ -1,5 +1,5 @@
 # Generated from https://raw.githubusercontent.com/tmobile/tmus-geofeed/main/tmus-geo-ip.txt
-# Last updated: 2026-12-23T12:57:18.391Z
+# Last updated: 2026-12-24T13:02:33.789Z
 172.32.0.0/11
 208.54.0.0/17
 208.54.128.0/19
